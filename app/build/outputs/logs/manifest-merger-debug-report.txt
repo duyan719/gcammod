@@ -1,0 +1,304 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:2:1-69:12
+INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:2:1-69:12
+INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:2:1-69:12
+INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:2:1-69:12
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:15:1-37:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:16.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\27dcffa6323cd9f56a1de2992e6aaa40\transformed\firebase-appcheck-interop-16.1.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8db4f8c6cc315be7465f358f60e7aac5\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.firebase:firebase-components:17.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\370cb50644dfa0b4851575e1c940b955\transformed\firebase-components-17.0.1\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e263330c6cbcb3857b4e079edead88d6\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e0608cf723d8650dd44df1ed7d0c1dae\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\5df34aa018db320bbe17abe0087d4958\transformed\fragment-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\dc2a7c2b02400b7912b3e42850a36a68\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6a667a4dc5176b7a654215cf6ed374f3\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\60f9d441eb81fa5d1f72f7ae1d7dd49e\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\762fef6f9bf4329914265cf94570326a\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\3501cdffa519e52e82ae726b3c4e27bb\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\7308705226edece28821367afd2310e0\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\69914c08b67117ec79335d447331a2f9\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\bd0c204ef955b7169001dd49b0337188\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e13248df375d714ff9379ef6a269d29e\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\22166ba851fb54ae6b75bbb5b01bb297\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f032ba3ac024cd73080f66e69e5c6ec1\transformed\core-1.2.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\11d69acf3e706cbd6206bf6401a3bd32\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\bba67d4e5b1054be3e275b93bfa560d4\transformed\lifecycle-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\ea37050b089597ffc7f0d8a170d0e79f\transformed\lifecycle-viewmodel-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8182909c1063fb9940eaf180cc150c45\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\a59bc7d498499c735af3901908e8b856\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\31b8bd03872553d7d487af280e4cb1f4\transformed\core-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\4e0709033c403ad0caf6d384c25b02c7\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\d2e4d09790aef9798ab6f0943e6757de\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e8a3bca59df1f5c30a14acf4e4a4f182\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75f9adf1fe7ac0e27671f7ccca35f489\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\9e9d54815ed2b71b2dd8e2cb72274558\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:4:5-35
+		INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:2:11-57
+	android:versionCode
+		INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:3:5-63
+uses-feature#android.hardware.telephony
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:7:5-9:36
+	android:required
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:9:9-33
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:8:9-50
+application
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:10:5-46:19
+INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:10:5-46:19
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:16.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\27dcffa6323cd9f56a1de2992e6aaa40\transformed\firebase-appcheck-interop-16.1.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:16.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\27dcffa6323cd9f56a1de2992e6aaa40\transformed\firebase-appcheck-interop-16.1.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8db4f8c6cc315be7465f358f60e7aac5\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8db4f8c6cc315be7465f358f60e7aac5\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:24:5-37:19
+MERGED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:24:5-37:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e0608cf723d8650dd44df1ed7d0c1dae\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e0608cf723d8650dd44df1ed7d0c1dae\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f032ba3ac024cd73080f66e69e5c6ec1\transformed\core-1.2.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f032ba3ac024cd73080f66e69e5c6ec1\transformed\core-1.2.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\11d69acf3e706cbd6206bf6401a3bd32\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\11d69acf3e706cbd6206bf6401a3bd32\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f032ba3ac024cd73080f66e69e5c6ec1\transformed\core-1.2.0\AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:15:9-35
+	android:label
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:13:9-41
+	android:roundIcon
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:14:9-54
+	android:icon
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:12:9-43
+	android:allowBackup
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:16:9-42
+activity#com.example.ghostcam.LoginActivity
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:18:9-27:20
+	android:label
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:20:13-45
+	android:exported
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:21:13-36
+	android:theme
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:22:13-46
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:19:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:23:13-26:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:24:17-69
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:24:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:25:17-77
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:25:27-74
+activity#com.example.ghostcam.MainActivity
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:30:9-34:20
+	android:label
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:32:13-45
+	android:theme
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:33:13-46
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:31:13-41
+meta-data#xposedmodule
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:37:9-39:36
+	android:value
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:39:13-33
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:38:13-40
+meta-data#xposeddescription
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:40:9-42:40
+	android:value
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:42:13-37
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:41:13-45
+meta-data#xposedminversion
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:43:9-45:34
+	android:value
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:45:13-31
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:44:13-44
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:49:5-80
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:49:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:50:5-79
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:50:22-77
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:51:5-82
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:51:22-79
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:53:5-75
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:53:22-72
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:54:5-76
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:54:22-73
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:55:5-67
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:25:5-67
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:55:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:56:5-79
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:56:22-76
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:58:5-79
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:58:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:59:5-81
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:59:22-78
+uses-permission#android.permission.READ_PRIVILEGED_PHONE_STATE
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:63:5-64:47
+	tools:ignore
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:64:9-44
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:63:22-83
+uses-permission#android.permission.READ_PHONE_NUMBERS
+ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:65:5-77
+	android:name
+		ADDED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml:65:22-74
+uses-sdk
+INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:16.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\27dcffa6323cd9f56a1de2992e6aaa40\transformed\firebase-appcheck-interop-16.1.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:16.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\27dcffa6323cd9f56a1de2992e6aaa40\transformed\firebase-appcheck-interop-16.1.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8db4f8c6cc315be7465f358f60e7aac5\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8db4f8c6cc315be7465f358f60e7aac5\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:17.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\370cb50644dfa0b4851575e1c940b955\transformed\firebase-components-17.0.1\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:17.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\370cb50644dfa0b4851575e1c940b955\transformed\firebase-components-17.0.1\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e263330c6cbcb3857b4e079edead88d6\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e263330c6cbcb3857b4e079edead88d6\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e0608cf723d8650dd44df1ed7d0c1dae\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e0608cf723d8650dd44df1ed7d0c1dae\transformed\play-services-tasks-18.0.1\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\5df34aa018db320bbe17abe0087d4958\transformed\fragment-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\5df34aa018db320bbe17abe0087d4958\transformed\fragment-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\dc2a7c2b02400b7912b3e42850a36a68\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\dc2a7c2b02400b7912b3e42850a36a68\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6a667a4dc5176b7a654215cf6ed374f3\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6a667a4dc5176b7a654215cf6ed374f3\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\60f9d441eb81fa5d1f72f7ae1d7dd49e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\60f9d441eb81fa5d1f72f7ae1d7dd49e\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\762fef6f9bf4329914265cf94570326a\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\762fef6f9bf4329914265cf94570326a\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\3501cdffa519e52e82ae726b3c4e27bb\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\3501cdffa519e52e82ae726b3c4e27bb\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\7308705226edece28821367afd2310e0\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\7308705226edece28821367afd2310e0\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\69914c08b67117ec79335d447331a2f9\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\69914c08b67117ec79335d447331a2f9\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\bd0c204ef955b7169001dd49b0337188\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\bd0c204ef955b7169001dd49b0337188\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e13248df375d714ff9379ef6a269d29e\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e13248df375d714ff9379ef6a269d29e\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\22166ba851fb54ae6b75bbb5b01bb297\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\22166ba851fb54ae6b75bbb5b01bb297\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f032ba3ac024cd73080f66e69e5c6ec1\transformed\core-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f032ba3ac024cd73080f66e69e5c6ec1\transformed\core-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\11d69acf3e706cbd6206bf6401a3bd32\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\11d69acf3e706cbd6206bf6401a3bd32\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\bba67d4e5b1054be3e275b93bfa560d4\transformed\lifecycle-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\bba67d4e5b1054be3e275b93bfa560d4\transformed\lifecycle-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\ea37050b089597ffc7f0d8a170d0e79f\transformed\lifecycle-viewmodel-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\ea37050b089597ffc7f0d8a170d0e79f\transformed\lifecycle-viewmodel-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8182909c1063fb9940eaf180cc150c45\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\8182909c1063fb9940eaf180cc150c45\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\a59bc7d498499c735af3901908e8b856\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\a59bc7d498499c735af3901908e8b856\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\31b8bd03872553d7d487af280e4cb1f4\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\31b8bd03872553d7d487af280e4cb1f4\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\4e0709033c403ad0caf6d384c25b02c7\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\4e0709033c403ad0caf6d384c25b02c7\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\d2e4d09790aef9798ab6f0943e6757de\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\d2e4d09790aef9798ab6f0943e6757de\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e8a3bca59df1f5c30a14acf4e4a4f182\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\e8a3bca59df1f5c30a14acf4e4a4f182\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75f9adf1fe7ac0e27671f7ccca35f489\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75f9adf1fe7ac0e27671f7ccca35f489\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\9e9d54815ed2b71b2dd8e2cb72274558\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\9e9d54815ed2b71b2dd8e2cb72274558\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\AndroidManifest.xml
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:32:9-36:35
+MERGED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:32:9-36:35
+	android:exported
+		ADDED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:30:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:36:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:34:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:29:13-84
+meta-data#com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar
+ADDED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:31:13-33:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:33:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:20.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\6f46b97e0c3984bb8930dd1b8d61a489\transformed\firebase-database-20.1.0\AndroidManifest.xml:32:17-109
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:25:9-30:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:27:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:29:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:28:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:30:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:20.2.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\AndroidManifest.xml:26:13-77
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58

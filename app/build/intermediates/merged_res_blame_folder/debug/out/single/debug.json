@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/layout_activity_main.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/layout_activity_login.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/drawable_ic_logo.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/drawable/ic_logo.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/drawable_border.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/drawable/border.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xxhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-mdpi_ic_launcher_background.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/color_switch_thumb_color.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/color/switch_thumb_color.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.example.ghostcam.app-pngs-6:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xhdpi_ic_launcher_background.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/drawable_cursor_color.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/drawable/cursor_color.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/color_switch_track_color.xml.flat",
+        "source": "com.example.ghostcam.app-main-12:/color/switch_track_color.xml"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.ghostcam.app-merged_res-10:/mipmap-hdpi_ic_launcher_background.png.flat",
+        "source": "com.example.ghostcam.app-main-12:/mipmap-hdpi/ic_launcher_background.png"
+    }
+]

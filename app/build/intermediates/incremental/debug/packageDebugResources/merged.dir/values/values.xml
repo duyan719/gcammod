@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="Warning">DO NOT USE FOR ILLEGAL PURPOSES!! YOU ARE FULLY RESPONSIBLE FOR ALL CONSEQUENCES!!</string>
+    <string name="app_name">GhostCam</string>
+    <string name="click_to_go_to_repo">click to access the repository</string>
+    <string name="description">Please visit the online repository to check the latest updates, user manual, and report bugs</string>
+    <string name="firebase_database_url" translatable="false">https://gcam-cf1d9-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">482772066915</string>
+    <string name="gitee" translatable="false">Gitee platform (Faster access in Mainland China)</string>
+    <string name="google_api_key" translatable="false">AIzaSyDhfq5lKtpvZ9rjY9rtZ5D9yuWZWbR6N0I</string>
+    <string name="google_app_id" translatable="false">1:482772066915:android:cf96f7a1258115be008e56</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDhfq5lKtpvZ9rjY9rtZ5D9yuWZWbR6N0I</string>
+    <string name="google_storage_bucket" translatable="false">gcam-cf1d9.appspot.com</string>
+    <string name="negative">Decline</string>
+    <string name="permission_description">Local storage access is used to set up configuration files. If denied, you will need to set up the file manually.</string>
+    <string name="permission_lack_warn">Lacking access permissions</string>
+    <string name="positive">Agree</string>
+    <string name="project_id" translatable="false">gcam-cf1d9</string>
+    <string name="switch1">Warning when lacking access permissions</string>
+    <string name="switch2">Disable GhostCam</string>
+    <string name="switch3">Play sound</string>
+    <string name="switch4">Private mode (Always on)</string>
+    <string name="switch5">Disable notifications</string>
+    <style name="Theme.VCAM" parent="android:Theme.DeviceDefault.Light">
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.ghostcam.app-mergeDebugResources-8:/values-zh-rMO/values-zh-rMO.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Anix204\\Desktop\\ghostcam-android-main\\app\\src\\main\\res\\values-zh-rMO\\strings.xml",
+                    "from": {
+                        "startLines": "4,1,2,3,13,11,10,12,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "276,16,62,140,982,745,682,937,387,463,516,563,624",
+                        "endColumns": "110,45,77,135,44,191,62,44,75,52,46,60,57",
+                        "endOffsets": "382,57,135,271,1022,932,740,977,458,511,558,619,677"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,166,212,290,426,471,663,726,771,847,900,947,1008",
+                        "endColumns": "110,45,77,135,44,191,62,44,75,52,46,60,57",
+                        "endOffsets": "161,207,285,421,466,658,721,766,842,895,942,1003,1061"
+                    }
+                }
+            ]
+        }
+    ]
+}

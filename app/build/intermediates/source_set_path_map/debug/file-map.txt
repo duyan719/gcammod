@@ -1,0 +1,13 @@
+com.example.ghostcam.app-play-services-base-18.0.1-0 C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\258d09741483fb4187e37604e4b8fd1c\transformed\play-services-base-18.0.1\res
+com.example.ghostcam.app-coordinatorlayout-1.0.0-1 C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\3501cdffa519e52e82ae726b3c4e27bb\transformed\coordinatorlayout-1.0.0\res
+com.example.ghostcam.app-play-services-basement-18.1.0-2 C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\75a3f630b92d28a18828d8b024d22bb1\transformed\play-services-basement-18.1.0\res
+com.example.ghostcam.app-core-1.2.0-3 C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f032ba3ac024cd73080f66e69e5c6ec1\transformed\core-1.2.0\res
+com.example.ghostcam.app-firebase-common-20.2.0-4 C:\Users\Anix204\.gradle\caches\9.0-milestone-1\transforms\f4e37f6a6a4ea400118c6975abaf77d1\transformed\firebase-common-20.2.0\res
+com.example.ghostcam.app-google-services-5 C:\Users\Anix204\Desktop\ghostcam-android-main\app\build\generated\res\google-services\debug
+com.example.ghostcam.app-pngs-6 C:\Users\Anix204\Desktop\ghostcam-android-main\app\build\generated\res\pngs\debug
+com.example.ghostcam.app-resValues-7 C:\Users\Anix204\Desktop\ghostcam-android-main\app\build\generated\res\resValues\debug
+com.example.ghostcam.app-packageDebugResources-8 C:\Users\Anix204\Desktop\ghostcam-android-main\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.ghostcam.app-packageDebugResources-9 C:\Users\Anix204\Desktop\ghostcam-android-main\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.ghostcam.app-merged_res-10 C:\Users\Anix204\Desktop\ghostcam-android-main\app\build\intermediates\merged_res\debug
+com.example.ghostcam.app-debug-11 C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\debug\res
+com.example.ghostcam.app-main-12 C:\Users\Anix204\Desktop\ghostcam-android-main\app\src\main\res

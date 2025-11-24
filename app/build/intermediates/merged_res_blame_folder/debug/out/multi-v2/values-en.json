@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.ghostcam.app-mergeDebugResources-8:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Anix204\\Desktop\\ghostcam-android-main\\app\\src\\main\\res\\values-en\\strings.xml",
+                    "from": {
+                        "startLines": "5,2,3,4,14,12,11,13,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "312,55,101,180,1024,801,726,981,431,507,560,607,668",
+                        "endColumns": "118,45,78,131,44,179,74,42,75,52,46,60,57",
+                        "endOffsets": "426,96,175,307,1064,976,796,1019,502,555,602,663,721"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,174,220,299,431,476,656,731,774,850,903,950,1011",
+                        "endColumns": "118,45,78,131,44,179,74,42,75,52,46,60,57",
+                        "endOffsets": "169,215,294,426,471,651,726,769,845,898,945,1006,1064"
+                    }
+                }
+            ]
+        }
+    ]
+}
